@@ -4,48 +4,32 @@ A clean, straightforward, and efficient Command Line Interface (CLI) calculator 
 
 ---
 
-## 🌟 About the Developer
-
-*   **Age/Class:** 16 Years Old (Class 10th) 🎯
-*   **Future Goal:** B.Tech in Artificial Intelligence and Machine Learning (AI-ML).
-*   **Milestone:** Successfully completed the **100 Days of Code** challenge!
-*   **Current Focus:** Learning Data Structures & Algorithms (DSA) and data science libraries like **NumPy** and **Pandas**.
-
----
-
 ## ✨ Key Features
 
-*   **Instant Multi-Operation:** Computes Addition, Subtraction, Multiplication, and Division simultaneously upon user input.
-*   **User-Friendly Interactive Interface:** Displays confirmation of inputs alongside beautifully formatted mathematical expressions (e.g., `5 + 3 = 8`).
-*   **Lightweight & Fast:** Written in pure Python without using any external libraries, making it run instantly.
+* **Instant Multi-Operation:** Computes Addition, Subtraction, Multiplication, and Division simultaneously upon user input.
+* **User-Friendly Interactive Interface:** Displays confirmation of inputs alongside beautifully formatted mathematical expressions (e.g., `5 + 3 = 8`).
+* **Lightweight & Fast:** Written in pure Python without using any external libraries, making it run instantly.
+* **Basic Input Validation:** Handles invalid numeric input gracefully.
+* **Division-by-Zero Handling:** Displays a clear message instead of crashing when the second number is zero.
 
 ---
 
 ## 🛠️ Code Logic Breakdown
 
 This project showcases fundamental Python scripting capabilities:
-*   **Dynamic Data Casting:** Converts input strings directly into integer datatypes (`int(input())`) to prepare them for mathematical operations.
-*   **Arithmetic Evaluation:** Uses built-in operators (`+`, `-`, `*`, `/`) for execution.
-*   **Structured String Formatting:** Leverages multi-argument `print()` statements to dynamically build user-facing results.
+
+* **Dynamic Data Casting:** Converts input strings directly into integer datatypes (`int(input())`) to prepare them for mathematical operations.
+* **Input Validation:** Uses `try/except` to ensure the user enters valid numbers.
+* **Arithmetic Evaluation:** Uses built-in operators (`+`, `-`, `*`, `/`) for execution.
+* **Structured String Formatting:** Leverages f-strings and `print()` statements to dynamically build user-facing results.
+* **Safe Division:** Checks whether the second number is zero before performing division.
 
 ---
 
-## 🚀 How to Run the Project
+## 📁 Project Structure
 
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com
-    ```
-2.  **Navigate to the project folder:**
-    ```bash
-    cd python-basic-calculator
-    ```
-3.  **Run the application:**
-    ```bash
-    python main.py
-    ```
-
----
-
-## 📝 Prerequisites
-*   Python 3.x installed on your machine.
+```text
+🚀 How to Run the Project
+git clone https://github.com/your-username/python-basic-calculator.git
+cd python-basic-calculator
+python main3.py
